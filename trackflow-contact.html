@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Contact TrackFlow about the DJ software, licensing, and beta testing." name="description"/>
+  <title>
+   Contact TrackFlow
+  </title>
+  <link href="Trackflow-icon.png" rel="icon" type="image/png"/>
+  <link href="style.css" rel="stylesheet"/>
+  <style>
+   body{margin:0;background:#090d17;color:#e4eafa;font-family:Arial,sans-serif}.tf-nav{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:18px max(20px,calc((100% - 1000px)/2));background:#0b1020;border-bottom:1px solid #293349}.tf-nav a{color:#dce6f4;text-decoration:none;font-weight:bold}.tf-nav .brand{font-size:26px;color:#0ff}.tf-nav div{display:flex;gap:20px;flex-wrap:wrap}.contact-wrap{width:min(620px,calc(100% - 36px));margin:60px auto 90px}.eyebrow{color:#0ff;text-transform:uppercase;letter-spacing:.16em;font-size:13px;font-weight:bold}h1{font-size:clamp(38px,6vw,58px);color:white;margin:12px 0}p{line-height:1.7;color:#cbd5e3}.contact-card{margin-top:30px;background:#141b2a;border:1px solid #33435b;border-radius:18px;padding:30px}label{display:block;font-weight:bold;margin:0 0 7px;color:#e7edf8}input,textarea{display:block;width:100%;box-sizing:border-box;padding:13px;margin:0 0 22px;background:#0a1120;border:1px solid #58667d;border-radius:8px;color:white;font:inherit}input:focus,textarea:focus{outline:2px solid #0ff;outline-offset:2px}button{border:0;border-radius:8px;background:linear-gradient(90deg,#00dede,#db4bd8);color:#080b15;padding:14px 28px;font-weight:800;font-size:16px;cursor:pointer}button:hover{filter:brightness(1.12)}footer{text-align:center;padding:24px;border-top:1px solid #293349;color:#b4c2d4}@media(max-width:560px){.tf-nav{justify-content:center}.tf-nav div{justify-content:center}.contact-card{padding:20px}}
+   .tf-nav a:hover,.tf-nav a:focus-visible{color:#ff70ed}.tf-nav a:focus-visible{outline:2px solid #00ffff;outline-offset:5px}.tf-nav a[aria-current="page"]{color:#00ffff;text-decoration:underline;text-underline-offset:6px}
+  </style>
+ </head>
+ <body>
+  <nav aria-label="TrackFlow navigation" class="tf-nav">
+   <a class="brand" href="trackflow.html" title="Return to TrackFlow home page">
+    TrackFlow
+   </a>
+   <div>
+    <a href="trackflow.html#features">
+     Features
+    </a>
+    <a href="trackflow.html#licensing">
+     Licensing
+    </a>
+    <a href="trackflow.html#screenshots">
+     Screenshots
+    </a>
+    <a href="trackflow.html#beta">
+     Beta Testing
+    </a>
+    <a aria-current="page" href="trackflow-contact.html">
+     Contact
+    </a>
+   </div>
+  </nav>
+  <main class="contact-wrap">
+   <div class="eyebrow">
+    TrackFlow product support &amp; inquiries
+   </div>
+   <h1>
+    Contact TrackFlow
+   </h1>
+   <p>
+    Have a question about TrackFlow, planned licensing, or becoming a beta tester? Send us a request using the form below.
+   </p>
+   <div class="contact-card">
+    <form action="https://formsubmit.co/DJ.Jukebox.Jim.Music@gmail.com" method="POST">
+     <input name="_subject" type="hidden" value="TrackFlow Product Inquiry"/>
+     <input name="_captcha" type="hidden" value="false"/>
+     <label for="name">
+      Your Name
+     </label>
+     <input autocomplete="name" id="name" maxlength="120" name="name" placeholder="First and last name" required="" type="text"/>
+     <label for="email">
+      Your Email
+     </label>
+     <input autocomplete="email" id="email" maxlength="254" name="email" placeholder="you@example.com" required="" type="email"/>
+     <label for="message">
+      Your Message
+     </label>
+     <textarea id="message" maxlength="5000" name="message" placeholder="Tell us about your question or interest in beta testing..." required="" rows="7"></textarea>
+     <button type="submit">
+      Send Request
+     </button>
+    </form>
+   </div>
+  </main>
+  <footer>
+   © 2026 TrackFlow. All rights reserved.
+  </footer>
+ </body>
+</html>

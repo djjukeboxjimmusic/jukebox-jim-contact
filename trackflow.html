@@ -1,13 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="TrackFlow DJ software: understand your music library, build cohesive sets, plan events, and find your next track with confidence.">
-  <title>TrackFlow DJ Software | Jukebox Jim Entertainment</title>
-  <link rel="icon" type="image/png" href="Trackflow-icon.png">
-  <link rel="stylesheet" href="style.css">
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="TrackFlow DJ software: understand your music library, build cohesive sets, plan events, and find your next track with confidence." name="description"/>
+<title>TrackFlow | DJ Library Intelligence &amp; Set Planning</title>
+<link href="Trackflow-icon.png" rel="icon" type="image/png"/>
+<link href="style.css" rel="stylesheet"/>
+<style>
     /* Page-specific additions; original site's style.css remains the base. */
     .tf-page{--cyan:#00ffff;--pink:#ff00ff;--muted:#bfc9d9;--panel:#111724;--line:#293349;color:#fff}
     .tf-page *{box-sizing:border-box}
@@ -56,72 +57,70 @@
     .tf-page footer{margin-top:0}
     @media(max-width:800px){.tf-hero-grid,.tf-split{grid-template-columns:1fr}.tf-hero-art{order:-1}.tf-hero .tf-logo{width:190px}.tf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tf-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.tf-hero{padding:42px 0}.tf-actions{justify-content:center}}
     @media(max-width:560px){.tf-grid,.tf-steps{grid-template-columns:1fr}.tf-wrap{width:min(100% - 28px,1120px)}.tf-section{padding:48px 0}.tf-card{padding:22px}.tf-hero h1{font-size:56px}.tf-page nav{position:static}.tf-page nav a{font-size:16px}.tf-actions .button{width:100%;margin:0}}
-  </style>
+  
+.tf-page{margin:0;background:#090d17}.tf-nav{position:relative;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:16px max(20px,calc((100% - 1120px)/2));background:#0b1020;border-bottom:1px solid #293349}.tf-nav div{display:flex;flex-wrap:wrap;gap:16px}.tf-nav a{color:#d9e7f3;text-decoration:none;font-weight:700;font-size:15px}.tf-nav .tf-wordmark{color:#00ffff;font-size:25px;letter-spacing:.02em}.tf-nav a:hover,.tf-nav a:focus-visible{color:#ff70ed}.tf-pro-card{border-color:#e35de1;box-shadow:0 0 0 1px #a738a255,0 8px 28px #0005}.tf-pro{display:inline-block;background:#5c165d;color:#fff;border:1px solid #e35de1;border-radius:30px;padding:5px 11px;font-size:11px;font-weight:800;letter-spacing:.09em;margin:0 0 12px}.tf-coming{max-width:800px;margin:0 auto 24px;color:#e8f4ff;line-height:1.7;background:#142536;border:1px solid #2b6172;padding:17px 22px;border-radius:12px}.tf-tier-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;text-align:left}.tf-tier{display:flex;flex-direction:column}.tf-tier ul{padding-left:20px;color:#d4dbe8;line-height:1.75;font-size:15px}.tf-tier li{margin:5px 0}.tf-tier-note{margin-top:auto!important;padding-top:18px;color:#9ff!important;font-weight:700}.tf-shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.tf-shot{aspect-ratio:16/10;border:2px dashed #365568;border-radius:15px;display:grid;place-items:center;color:#b4c8d6;background:#111a28;padding:18px;text-align:center}.tf-beta{text-align:center;background:linear-gradient(135deg,#102c37,#28132e)}@media(max-width:800px){.tf-tier-grid{grid-template-columns:1fr}.tf-shot-grid{grid-template-columns:1fr}.tf-nav{justify-content:center;text-align:center}.tf-nav div{justify-content:center}}
+.tf-platform{display:inline-flex;align-items:center;gap:9px;border:1px solid #367585;background:#0a2630;color:#c4ffff;padding:9px 15px;border-radius:999px;font-size:14px;font-weight:800;letter-spacing:.02em;margin:0 0 20px}.tf-platform-dot{width:9px;height:9px;border-radius:50%;background:#00ffff;box-shadow:0 0 10px #00ffff88}
+.tf-hero-art .tf-platform{display:flex;width:max-content;max-width:100%;margin:18px auto 0;justify-content:center}.tf-hero-art{text-align:center}
+
+.tf-beta-banner{background:linear-gradient(90deg,#14303d,#321538);border-bottom:1px solid #48596b;padding:12px max(18px,calc((100% - 1120px)/2))}.tf-beta-banner details{color:#e9f4ff}.tf-beta-banner summary{cursor:pointer;color:#aaffff;font-size:16px;padding:8px 0}.tf-beta-banner p{line-height:1.6}.tf-beta-banner .button{display:inline-block;margin:0 0 14px}.tf-keywords{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 18px;margin-top:22px}.tf-keywords span{color:#a9e2ed;font-size:14px}.tf-keywords span:not(:last-child):after{content:' •';color:#0ff;margin-left:14px}.tf-slide-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 2px 18px;scrollbar-width:thin}.tf-slide-track>.tf-card{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start}.tf-slide-track>.tf-image{flex:0 0 calc((100% - 18px)/2);scroll-snap-align:start;background:#121a28;border:1px solid #34495d;border-radius:12px;overflow:hidden;color:#c9e6f0;text-decoration:none}.tf-image img{width:100%;height:260px;object-fit:contain;background:#080e19;display:block}.tf-image span{display:block;padding:12px}.tf-slider-controls{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:12px}.tf-slider-controls button{background:#133040;color:#baffff;border:1px solid #357b87;border-radius:8px;font-size:23px;min-width:48px;min-height:44px;cursor:pointer}.tf-slider-controls button:disabled{opacity:.35;cursor:default}.tf-slider-controls .position{color:#cbd9e8;min-width:72px;text-align:center}@media(max-width:800px){.tf-slide-track>.tf-card{flex-basis:calc((100% - 18px)/2)}}@media(max-width:560px){.tf-slide-track>.tf-card,.tf-slide-track>.tf-image{flex-basis:100%}.tf-image img{height:220px}}@media(prefers-reduced-motion:reduce){.tf-slide-track{scroll-behavior:auto}}</style>
 </head>
-<body class="tf-page">
-  <header class="brand-header">
-    <div class="brand-bar">
-      <img src="jukebox-jim-front-white.png" alt="Jukebox Jim Entertainment logo" class="brand-logo">
-      <div class="brand-text"><div class="brand-title">Jukebox Jim Entertainment</div><div class="brand-tagline">Music Bingo • Name That Tune • Trivia • DJ Services</div></div>
-    </div>
-  </header>
-  <nav aria-label="Main navigation">
-    <a href="index.html">Home</a><a href="upcoming_events.html">Upcoming Events</a><a href="events.html">Event Services</a><a href="gallery.html">Gallery</a><a href="book.html">Booking</a><a href="trackflow.html" class="active" aria-current="page">TrackFlow</a><a href="contact.html">Contact</a>
-  </nav>
-  <main>
-    <section class="tf-hero">
-      <div class="tf-wrap tf-hero-grid">
-        <div>
-          <div class="tf-kicker">DJ set planning &amp; music library intelligence</div>
-          <h1><span class="tf-gradient">TrackFlow</span></h1>
-          <h2>Craft cohesive DJ sets.<br>Understand your library.<br>Perform with confidence.</h2>
-          <p>Go beyond a basic playlist. TrackFlow helps DJs discover the right tracks, shape the energy of a set, plan entire events, and make confident next-song decisions when the room changes.</p>
-          <div class="tf-actions"><a class="button" href="#features">Explore Features</a><a class="button tf-outline" href="contact.html">Ask About TrackFlow</a></div>
-          <div class="tf-pill-row"><span class="tf-pill">Library insights</span><span class="tf-pill">Smart set building</span><span class="tf-pill">Harmonic planning</span><span class="tf-pill">Live DJ guidance</span></div>
-        </div>
-        <div class="tf-hero-art"><img class="tf-logo" src="Trackflow-icon.png" alt="TrackFlow neon cyan and magenta TF waveform icon"></div>
-      </div>
-    </section>
-    <section class="tf-section" id="features">
-      <div class="tf-wrap">
-        <div class="tf-eyebrow">Built around the way DJs work</div>
-        <h2>From your music library to your next great set</h2>
-        <p class="tf-lead">Explore, analyze, build, and adapt with tools that connect your music's tempo, key, energy, and character to the crowd you're playing for.</p>
-        <div class="tf-grid">
-          <article class="tf-card"><div class="tf-icon">01 /</div><h3>Know Your Library</h3><p>See your collection by genre, BPM, Camelot key, energy, danceability, and more. Spot missing artwork and audio analysis at a glance.</p></article>
-          <article class="tf-card"><div class="tf-icon">02 /</div><h3>Explore the Sonic Track Map</h3><p>Discover clusters of similar-sounding songs, search by vibe, and select a group of tracks as the starting point for a set.</p></article>
-          <article class="tf-card"><div class="tf-icon">03 /</div><h3>Build Smarter DJ Sets</h3><p>Choose manual or automated set building. Guide transitions with energy curves, crowd profiles, BPM limits, and harmonic compatibility.</p></article>
-          <article class="tf-card"><div class="tf-icon">04 /</div><h3>Plan Complete Events</h3><p>Design multiple set blocks for an entire night, lock must-play songs, avoid repeats across sets, and save reusable event blueprints.</p></article>
-          <article class="tf-card"><div class="tf-icon">05 /</div><h3>Get Creative</h3><p>Build themed sets from words and ideas, map key-first journeys with the Camelot Set Planner, or organize music into smart crates.</p></article>
-          <article class="tf-card"><div class="tf-icon">06 /</div><h3>Adapt Live</h3><p>Explore next-track branch paths, find rescue tracks when the floor shifts, and log crowd reactions to inform future sets.</p></article>
-        </div>
-      </div>
-    </section>
-    <section class="tf-section tf-section-alt">
-      <div class="tf-wrap">
-        <div class="tf-eyebrow">Simple creative workflow</div><h2>Prepare with purpose. Play with freedom.</h2>
-        <p class="tf-lead">TrackFlow gives you structure before the gig and options when it's time to improvise.</p>
-        <div class="tf-steps">
-          <div class="tf-step"><h3>Connect your music</h3><p>Import or refresh your library and build a clearer picture of your collection.</p></div>
-          <div class="tf-step"><h3>Choose the vibe</h3><p>Filter by genre, tags, key, tempo, and energy. Set a crowd profile and target energy curve.</p></div>
-          <div class="tf-step"><h3>Build &amp; refine</h3><p>Generate sets or choose songs manually, then preview, reorder, swap, and export.</p></div>
-          <div class="tf-step"><h3>Read the room</h3><p>Use live recommendations and crowd-reaction history to pivot with confidence.</p></div>
-        </div>
-      </div>
-    </section>
-    <section class="tf-section">
-      <div class="tf-wrap tf-split">
-        <div><div class="tf-eyebrow">More than song order</div><h2>Build a musical journey</h2><p style="color:#d4dbe8;line-height:1.8">A great DJ set has a shape. TrackFlow helps you plan that shape without losing the flexibility to make the moment your own.</p><ul class="tf-list"><li>Steady Vibe, Gradual Build, Peak Time Drop, or Chill Down energy curves</li><li>Key-aware transitions using Camelot compatibility</li><li>Track previews and visual BPM, energy, and key progressions</li><li>Event-specific filters and do-not-play exclusions</li><li>Exportable playlists and crates, including M3U8 workflows</li></ul></div>
-        <aside class="tf-highlight"><h3>Made for real-world DJ moments</h3><p>From a wedding reception to a bar night or a packed dancefloor, the crowd can change direction fast. TrackFlow's Live Set Branch Paths and Live Rescue tools help you consider your next move instead of starting your search from scratch.</p></aside>
-      </div>
-    </section>
-    <section class="tf-section tf-section-alt">
-      <div class="tf-wrap"><div class="tf-eyebrow">Tools for the booth and the prep desk</div><h2>Designed to work with your DJ workflow</h2><p class="tf-lead">TrackFlow includes local library cache maintenance, audio-feature analysis, playlist exports, and optional VirtualDJ monitoring for live-track awareness. It also includes Lexicon DJ Local API connection settings for library synchronization.</p><div class="tf-highlight" style="max-width:800px;margin:auto;text-align:left"><h3>Plan. Preview. Export.</h3><p>Build a set in advance, inspect transitions, adjust the order, and export a playlist for your DJ workflow. TrackFlow is a planning and decision-support companion, not a replacement for your performance software.</p></div></div>
-    </section>
-    <section class="tf-section tf-cta" id="learn-more">
-      <div class="tf-wrap"><div class="tf-eyebrow">Take control of your next set</div><h2>Find your flow with TrackFlow.</h2><p class="tf-lead">Interested in TrackFlow, its features, or future availability? Get in touch with Jukebox Jim Entertainment.</p><a class="button" href="contact.html">Contact Us About TrackFlow</a><p class="tf-note">Product availability, pricing, and licensing details are not announced on this page.</p></div>
-    </section>
-  </main>
-  <footer><p>© 2026 Jukebox Jim Hayes • Jukebox Jim Entertainment • TrackFlow</p></footer>
-</body>
+<body class="tf-page"><nav aria-label="TrackFlow navigation" class="tf-nav"><a class="tf-wordmark" href="trackflow.html">TrackFlow</a><div><a href="#features">Features</a><a href="#licensing">Licensing</a><a href="#screenshots">Screenshots</a><a href="#beta">Beta Testing</a><a href="trackflow-contact.html">Contact</a></div></nav><div class="tf-beta-banner" id="beta"><details open=""><summary><strong>Beta testers wanted now!</strong> All PRO features included · Click to collapse</summary><p>Volunteer to beta test TrackFlow. All PRO-tier features will be available in the beta version.</p><a class="button" href="trackflow-contact.html">Volunteer as a Beta Tester</a></details></div>
+<main>
+<section class="tf-hero">
+<div class="tf-wrap tf-hero-grid">
+<div>
+<div class="tf-kicker">DJ set planning &amp; music library intelligence</div>
+<h1><span class="tf-gradient">TrackFlow</span></h1>
+<h2>Craft cohesive DJ sets.<br/>Understand your library.<br/>Perform with confidence.</h2>
+<p>Go beyond a basic playlist. TrackFlow helps DJs discover the right tracks, shape the energy of a set, plan entire events, and make confident next-song decisions when the room changes.</p>
+<div class="tf-actions" style="justify-content:center"><a class="button" href="#features">Explore Features</a><a class="button tf-outline" href="trackflow-contact.html">Ask About TrackFlow</a></div>
+<div class="tf-keywords"><span class="">Library insights</span><span class="">Smart set building</span><span class="">Harmonic planning</span><span class="">Live DJ guidance</span></div>
+</div>
+<div class="tf-hero-art"><img alt="TrackFlow neon cyan and magenta TF waveform icon" class="tf-logo" src="Trackflow-icon.png"/><div class="tf-platform" role="note"><span aria-hidden="true" class="tf-platform-dot"></span> Available for Windows</div></div>
+</div>
+</section>
+<section class="tf-section" id="features">
+<div class="tf-wrap">
+<div class="tf-eyebrow">Built around the way DJs work</div>
+<h2>From your music library to your next great set</h2>
+<p class="tf-lead">Explore, analyze, build, and adapt with tools that connect your music's tempo, key, energy, and character to the crowd you're playing for.</p>
+<div class="tf-slider"><div class="tf-slide-track" id="feature-track">
+<article class="tf-card"><div class="tf-icon">01 /</div><h3>Know Your Library</h3><p>See your collection by genre, BPM, Camelot key, energy, danceability, and more. Spot missing artwork and audio analysis at a glance.</p></article>
+<article class="tf-card"><div class="tf-icon">02 /</div><h3>Explore the Sonic Track Map</h3><p>Discover clusters of similar-sounding songs, search by vibe, and select a group of tracks as the starting point for a set.</p></article>
+<article class="tf-card"><div class="tf-icon">03 /</div><h3>Build Smarter DJ Sets</h3><p>Choose manual or automated set building. Guide transitions with energy curves, crowd profiles, BPM limits, and harmonic compatibility.</p></article>
+<article class="tf-card tf-pro-card"><div class="tf-icon">04 /</div><h3>Plan Complete Events</h3><span class="tf-pro">PRO LICENSE</span><p>Design multiple set blocks for an entire night, lock must-play songs, avoid repeats across sets, and save reusable event blueprints.</p></article>
+<article class="tf-card"><div class="tf-icon">05 /</div><h3>Get Creative</h3><p>Build themed sets from words and ideas, map key-first journeys with the Camelot Set Planner, or organize music into smart crates.</p></article>
+<article class="tf-card tf-pro-card"><div class="tf-icon">06 /</div><h3>Adapt Live</h3><span class="tf-pro">PRO LICENSE</span><p>Explore next-track branch paths, find rescue tracks when the floor shifts, and log crowd reactions to inform future sets.</p></article>
+</div><div class="tf-slider-controls"><button aria-label="Previous feature" class="prev" type="button">←</button><span aria-live="polite" class="position"></span><button aria-label="Next feature" class="next" type="button">→</button></div></div>
+</div>
+</section>
+<section class="tf-section tf-section-alt">
+<div class="tf-wrap">
+<div class="tf-eyebrow">Simple creative workflow</div><h2>Prepare with purpose. Play with freedom.</h2>
+<p class="tf-lead">TrackFlow gives you structure before the gig and options when it's time to improvise.</p>
+<div class="tf-steps">
+<div class="tf-step"><h3>Connect your music</h3><p>Import or refresh your library and build a clearer picture of your collection.</p></div>
+<div class="tf-step"><h3>Choose the vibe</h3><p>Filter by genre, tags, key, tempo, and energy. Set a crowd profile and target energy curve.</p></div>
+<div class="tf-step"><h3>Build &amp; refine</h3><p>Generate sets or choose songs manually, then preview, reorder, swap, and export.</p></div>
+<div class="tf-step"><h3>Read the room</h3><p>Use live recommendations and crowd-reaction history to pivot with confidence.</p></div>
+</div>
+</div>
+</section>
+<section class="tf-section">
+<div class="tf-wrap tf-split">
+<div><div class="tf-eyebrow">More than song order</div><h2>Build a musical journey</h2><p style="color:#d4dbe8;line-height:1.8">A great DJ set has a shape. TrackFlow helps you plan that shape without losing the flexibility to make the moment your own.</p><ul class="tf-list"><li>Steady Vibe, Gradual Build, Peak Time Drop, or Chill Down energy curves</li><li>Key-aware transitions using Camelot compatibility</li><li>Track previews and visual BPM, energy, and key progressions</li><li>Event-specific filters and do-not-play exclusions</li><li>Exportable playlists and crates, including M3U8 workflows</li></ul></div>
+<aside class="tf-highlight"><h3>Made for real-world DJ moments</h3><p>From a wedding reception to a bar night or a packed dancefloor, the crowd can change direction fast. TrackFlow's Live Set Branch Paths and Live Rescue tools help you consider your next move instead of starting your search from scratch.</p></aside>
+</div>
+</section>
+<section class="tf-section tf-section-alt">
+<div class="tf-wrap"><div class="tf-eyebrow">Tools for the booth and the prep desk</div><h2>Designed to work with your DJ workflow</h2><p class="tf-lead">TrackFlow includes local library cache maintenance, audio-feature analysis, playlist exports, and optional VirtualDJ monitoring for live-track awareness. It also includes Lexicon DJ Local API connection settings for library synchronization.</p><p class="tf-coming"><strong>Coming soon:</strong> Planned integrations with djay PRO, Engine DJ, Mixxx, Rekordbox, Serato, and Traktor.</p><div class="tf-highlight" style="max-width:800px;margin:auto;text-align:left"><h3>Plan. Preview. Export.</h3><p>Build a set in advance, inspect transitions, adjust the order, and export a playlist for your DJ workflow. TrackFlow is a planning and decision-support companion, not a replacement for your performance software.</p></div></div>
+</section>
+<section class="tf-section" id="licensing"><div class="tf-wrap"><div class="tf-eyebrow">Planned licensing</div><h2>Choose your TrackFlow experience</h2><p class="tf-lead">Explore the planned licensing tiers. Pricing and release dates have not yet been announced.</p><div class="tf-tier-grid"><article class="tf-card tf-tier"><div class="tf-eyebrow">Free / Demo</div><h3>Try TrackFlow for 30 days</h3><p>All Basic-tier features, free for 30 days so you can try before you buy.</p><p class="tf-tier-note">30-day trial · Planned</p></article><article class="tf-card tf-tier"><div class="tf-eyebrow">Basic</div><h3>Build with confidence</h3><ul><li>Music library ingest (your library remains unmodified)</li><li>Library Insights</li><li>Sonic Track Map</li><li>Manual Set Builder</li><li>Automated Set Builder</li><li>Word Play Set Builder</li><li>Camelot Set Planner</li><li>Automated Crate Builder</li><li>Library Cache Maintenance: re-sync or reset/rebuild</li></ul><p class="tf-tier-note">Planned</p></article><article class="tf-card tf-tier"><div class="tf-eyebrow">PRO</div><h3>Plan the night. Adapt live.</h3><p>Everything in Basic, plus:</p><ul><li>Audio Feature Inspector</li><li>Event Sets Architect: automatically generate sets from linked definitions for individual timeline based sets using your selected Energy Level curve and set track filters...for your entire event</li><li>Live Set Branch Tree visualization</li><li>Live Rescue track recommendations</li><li>Live Track Crowd Reaction Scoring</li><li>Crowd Reaction Reporting</li></ul><p class="tf-tier-note">Planned</p></article></div></div></section><section class="tf-section tf-section-alt" id="screenshots"><div class="tf-wrap"><div class="tf-eyebrow">Product preview</div><h2>TrackFlow screenshots</h2><p class="tf-lead">Browse screenshots below. Click an image to open its full-size PNG in a new tab.</p><div class="tf-slider"><div class="tf-slide-track" id="image-track"><p id="image-status">Loading screenshots...</p></div><div class="tf-slider-controls"><button aria-label="Previous screenshot" class="prev" type="button">←</button><span aria-live="polite" class="position"></span><button aria-label="Next screenshot" class="next" type="button">→</button></div></div></div></section><section class="tf-section tf-cta" id="learn-more">
+<div class="tf-wrap"><div class="tf-eyebrow">Take control of your next set</div><h2>Find your flow with TrackFlow.</h2><p class="tf-lead">Questions about TrackFlow, licensing, or beta testing? Reach out to the TrackFlow team.</p><a class="button" href="trackflow-contact.html">Contact Us About TrackFlow</a><p class="tf-note">Licensing tiers and feature availability are planned and subject to change.</p></div>
+</section>
+</main>
+<footer><p>© 2026 TrackFlow. All rights reserved.</p></footer>
+<script>async function loadImages(){const track=document.getElementById('image-track');try{const r=await fetch('tf-images/manifest.json',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const data=await r.json();const files=Array.isArray(data)?data:data.images;if(!Array.isArray(files))throw Error('Invalid manifest');track.replaceChildren();for(const file of files){if(typeof file!=='string'||!/^[^/\\]+\.png$/i.test(file))continue;const a=document.createElement('a');a.className='tf-image';a.href='tf-images/'+encodeURIComponent(file);a.target='_blank';a.rel='noopener noreferrer';const img=document.createElement('img');img.src=a.href;img.alt='TrackFlow screenshot '+file;img.loading='lazy';const caption=document.createElement('span');caption.textContent=file;a.append(img,caption);track.append(a)}if(!track.children.length)track.textContent='No PNG files listed in the image manifest.';}catch(e){track.textContent='Unable to load screenshots. Check tf-images/manifest.json on the web server.';console.error(e)}initSliders()}
+function initSliders(){document.querySelectorAll('.tf-slider').forEach(slider=>{if(slider.dataset.ready)return;slider.dataset.ready='yes';const track=slider.querySelector('.tf-slide-track'),prev=slider.querySelector('.prev'),next=slider.querySelector('.next'),label=slider.querySelector('.position');const getItems=()=>[...track.children].filter(x=>x.matches('article,a.tf-image'));const update=()=>{const items=getItems();let i=0;items.forEach((item,j)=>{if(item.offsetLeft-items[0].offsetLeft<=track.scrollLeft+4)i=j});label.textContent=items.length?`${i+1} / ${items.length}`:'0 / 0';prev.disabled=track.scrollLeft<=2;next.disabled=!items.length||track.scrollLeft>=track.scrollWidth-track.clientWidth-2};const move=dir=>{const items=getItems();if(!items.length)return;const step=items.length>1?items[1].offsetLeft-items[0].offsetLeft:items[0].offsetWidth;track.scrollBy({left:dir*step,behavior:'smooth'});setTimeout(update,400)};prev.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));track.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);update()})}
+initSliders();loadImages();</script></body>
 </html>
