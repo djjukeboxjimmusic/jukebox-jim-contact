@@ -207,10 +207,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <section class="questionnaire-container">
 
-<form action="https://formsubmit.co/DJ.Jukebox.Jim.Music@gmail.com" method="POST">
+<form id="party-form" novalidate>
+<input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;pointer-events:none;">
 
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="https://djjukeboxjimmusic.github.io/jukebox-jim-contact/party-thankyou.html">
 
 <h2>Party Details</h2>
 
@@ -262,6 +261,7 @@ document.addEventListener("DOMContentLoaded", () => {
 <textarea name="other_notes" rows="3"></textarea>
 
 <button class="button" type="submit" style="display:block; margin:20px auto 0;">Submit Questionnaire</button>
+<div id="form-status" role="status" aria-live="polite" style="margin-top:14px;font-weight:bold;text-align:center;"></div>
 
 </form>
 </section>
@@ -270,5 +270,55 @@ document.addEventListener("DOMContentLoaded", () => {
     <p>© 2026 Jukebox Jim Hayes – DJ & Event Entertainment</p>
 </footer>
 
+<script>
+(() => {
+  const form = document.getElementById("party-form");
+  const statusEl = document.getElementById("form-status");
+  if (!form) return;
+  const btn = form.querySelector('button[type="submit"]');
+  const defaultLabel = btn ? btn.textContent.trim() : "Submit Questionnaire";
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+
+    const fd = new FormData(form);
+    const company = String(fd.get("company") || "").trim();
+    const name = String(fd.get("coordinator_name") || "Party Client").trim() || "Party Client";
+    const email = String(fd.get("email") || "no-reply@trackflow-playlist.com").trim() || "no-reply@trackflow-playlist.com";
+
+    const lines = [];
+    for (const [k, v] of fd.entries()) {
+      if (k === "company") continue;
+      lines.push(`${k}: ${String(v).trim()}`);
+    }
+
+    if (btn) { btn.disabled = true; btn.textContent = "Submitting..."; }
+    if (statusEl) statusEl.textContent = "";
+
+    try {
+      const res = await fetch("https://trackflow-playlist.com/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name,
+          email,
+          message: lines.join("\n"),
+          company,
+          source: "jukebox-jim-contact/party-questionnaire.html"
+        })
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) throw new Error(data.error || "Could not submit questionnaire.");
+      window.location.href = "https://djjukeboxjimmusic.github.io/jukebox-jim-contact/party-thankyou.html";
+    } catch (err) {
+      if (statusEl) statusEl.textContent = err.message || "Network error submitting questionnaire.";
+      if (btn) { btn.disabled = false; btn.textContent = defaultLabel; }
+    }
+  });
+})();
+</script>
+
 </body>
+
 </html>

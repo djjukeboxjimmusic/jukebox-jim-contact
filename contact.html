@@ -72,13 +72,8 @@
         Send a Message
     </h2>
 
-    <form action="https://formsubmit.co/DJ.Jukebox.Jim.Music@gmail.com" method="POST" style="text-align:center; margin:auto; max-width:600px;">
-
-        <!-- Protect from spam -->
-        <input type="hidden" name="_captcha" value="false">
-
-        <!-- Redirect after submission -->
-        <input type="hidden" name="_next" value="https://djjukeboxjimmusic.github.io/jukebox-jim-contact/thankyou.html">
+    <form id="contact-form" novalidate style="text-align:center; margin:auto; max-width:600px;">
+        <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;pointer-events:none;">
 
         <label for="name">Your Name</label><br>
         <input id="name" type="text" name="name" autocomplete="name" required placeholder="First and Last Name" style="width:100%; padding:10px; margin-top:6px;"><br><br>
@@ -87,7 +82,7 @@
         <input id="email" type="email" name="email" autocomplete="email" required placeholder="you@example.com" style="width:100%; padding:10px; margin-top:6px;"><br><br>
 
         <label for="phone">Your Phone Number</label><br>
-        <input id="phone" type="text" name="phone" autocomplete="phone" required placeholder="(123) 456‑7890" style="width:100%; padding:10px; margin-top:6px;"><br><br>
+        <input id="phone" type="text" name="phone" autocomplete="tel" required placeholder="(123) 456-7890" style="width:100%; padding:10px; margin-top:6px;"><br><br>
 
         <label for="message">Message</label><br>
         <textarea id="message" name="message" rows="5" required placeholder="Tell me how I can help..." style="width:100%; padding:10px; margin-top:6px;"></textarea><br><br>
@@ -95,6 +90,7 @@
         <button class="button" type="submit" style="display:block; margin:20px auto 0;">
             Send Message
         </button>
+        <div id="form-status" role="status" aria-live="polite" style="margin-top:14px;font-weight:bold;"></div>
     </form>
 
 </section>
@@ -103,5 +99,51 @@
     <p>© 2026 Jukebox Jim Hayes – DJ & Event Entertainment</p>
 </footer>
 
+<script>
+(() => {
+  const form = document.getElementById("contact-form");
+  const statusEl = document.getElementById("form-status");
+  if (!form) return;
+  const btn = form.querySelector('button[type="submit"]');
+  const defaultLabel = btn ? btn.textContent.trim() : "Send Message";
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+
+    const fd = new FormData(form);
+    const name = String(fd.get("name") || "").trim();
+    const email = String(fd.get("email") || "").trim();
+    const phone = String(fd.get("phone") || "").trim();
+    const message = String(fd.get("message") || "").trim();
+    const company = String(fd.get("company") || "").trim();
+
+    if (btn) { btn.disabled = true; btn.textContent = "Sending..."; }
+    if (statusEl) statusEl.textContent = "";
+
+    try {
+      const res = await fetch("https://trackflow-playlist.com/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name,
+          email,
+          message: `Phone: ${phone}\n\n${message}`,
+          company,
+          source: "jukebox-jim-contact/contact.html"
+        })
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) throw new Error(data.error || "Could not send your message.");
+      window.location.href = "https://djjukeboxjimmusic.github.io/jukebox-jim-contact/thankyou.html";
+    } catch (err) {
+      if (statusEl) statusEl.textContent = err.message || "Network error sending message.";
+      if (btn) { btn.disabled = false; btn.textContent = defaultLabel; }
+    }
+  });
+})();
+</script>
+
 </body>
+
 </html>
